@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IAG",
+    "DHS",
+    "GAI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "A": "minecraft:amethyst_shard",
+    "G": "minecraft:gold_block",
+    "D": "minecraft:diamond_block",
+    "H": {
+      "fabric:type": "fabric:custom_data",
+      "base": "minecraft:red_dye",
+      "nbt": "{head_and_heart_heart_dye:1b}"
+    },
+    "S": "minecraft:sand"
+  },
+  "result": {
+    "id": "minecraft:red_dye",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {"text": "Revival Heart"},
+      "minecraft:rarity": "epic",
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:custom_data": "{head_and_heart_revival_heart:1b}"
+    }
+  }
+}

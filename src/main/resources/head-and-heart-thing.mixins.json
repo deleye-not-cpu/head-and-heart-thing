@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "com.deleye.headandheartthing.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ExampleMixin",
+		"SkullBlockEntityMixin",
+		"BlockEntityMixin",
+		"CraftingMenuMixin",
+		"AbstractContainerMenuMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,6 @@
+{
+  "gamerule.hhLoseHeartOnDeath": "Lose Heart on Death",
+  "gamerule.hhLoseHeartOnDeath.description": "Whether player deaths remove max-health hearts",
+  "gamerule.hhRevivalHeart": "Revival Hearts",
+  "gamerule.hhRevivalHeart.description": "Whether Revival Hearts can be crafted and used"
+}

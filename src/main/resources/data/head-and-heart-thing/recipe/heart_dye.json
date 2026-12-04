@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ARA",
+    "RDR",
+    "ARA"
+  ],
+  "key": {
+    "A": "minecraft:red_dye",
+    "R": "minecraft:redstone",
+    "D": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "minecraft:red_dye",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {"text": "Heart Dye"},
+      "minecraft:rarity": "uncommon",
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:custom_data": "{head_and_heart_heart_dye:1b}"
+    }
+  }
+}
