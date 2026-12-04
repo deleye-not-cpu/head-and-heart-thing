@@ -191,8 +191,6 @@ public class HeadAndHeartThing implements ModInitializer {
 		return InteractionResult.SUCCESS;
 	}
 
-	}
-
 	public static boolean isRevivalHeart(ItemStack stack) {
 		return stack.is(Items.RED_DYE)
 				&& stack.getOrDefault(DataComponents.CUSTOM_DATA, net.minecraft.world.item.component.CustomData.EMPTY)
