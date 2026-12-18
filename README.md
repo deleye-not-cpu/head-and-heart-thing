@@ -15,4 +15,4 @@ For Fabric project setup instructions, see the [Fabric documentation](https://do
 
 ## License
 
-This template is available under the CC0 license.
+This template is available under the GNU General Public License v3.0.
